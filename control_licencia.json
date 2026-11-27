@@ -5,8 +5,8 @@
   "dias_gracia_offline": 5,
   "equipos_bloqueados": [],
   "equipos_autorizados": [],
-  "version_actual": "1.0.1",
+  "version_actual": "1.0.2",
   "actualizacion_obligatoria": false,
   "url_descarga": "https://github.com/alonso21vu/Control-Validacion/releases/latest/download/Validacion_PostIt.exe",
-  "notas_actualizacion": "Arranque mas rapido con pantalla de carga PENSIV, bienvenida personalizada y paneles redimensionables."
+  "notas_actualizacion": "Botón para ocultar barra de herramientas y botón para ocultar/mostrar el sello al imprimir."
 }
