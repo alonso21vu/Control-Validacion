@@ -1,8 +1,12 @@
 {
-  "estado": "desactivado",
+  "estado": "activado",
   "mensaje": "El sistema se encuentra temporalmente desactivado. Contacta al administrador Alonso Ventura.",
   "fecha_expiracion": "2027-12-31",
   "dias_gracia_offline": 5,
   "equipos_bloqueados": [],
-  "equipos_autorizados": []
+  "equipos_autorizados": [],
+  "version_actual": "1.0.0",
+  "actualizacion_obligatoria": false,
+  "url_descarga": "https://github.com/alonso21vu/Control-Validacion/releases/latest/download/Validacion_PostIt.exe",
+  "notas_actualizacion": "Versión inicial de Validación & Post-It."
 }
