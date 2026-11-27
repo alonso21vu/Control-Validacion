@@ -5,8 +5,8 @@
   "dias_gracia_offline": 5,
   "equipos_bloqueados": [],
   "equipos_autorizados": [],
-  "version_actual": "1.0.0",
+  "version_actual": "1.0.1",
   "actualizacion_obligatoria": false,
   "url_descarga": "https://github.com/alonso21vu/Control-Validacion/releases/latest/download/Validacion_PostIt.exe",
-  "notas_actualizacion": "Versión inicial de Validación & Post-It."
+  "notas_actualizacion": "Arranque mas rapido con pantalla de carga PENSIV, bienvenida personalizada y paneles redimensionables."
 }
