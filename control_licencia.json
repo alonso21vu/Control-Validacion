@@ -1,0 +1,8 @@
+{
+  "estado": "activado",
+  "mensaje": "El sistema se encuentra temporalmente desactivado. Contacta al administrador Alonso Ventura.",
+  "fecha_expiracion": "2027-12-31",
+  "dias_gracia_offline": 5,
+  "equipos_bloqueados": [],
+  "equipos_autorizados": []
+}
