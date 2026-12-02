@@ -5,8 +5,8 @@
   "dias_gracia_offline": 5,
   "equipos_bloqueados": [],
   "equipos_autorizados": [],
-  "version_actual": "1.0.3",
+  "version_actual": "1.0.4",
   "actualizacion_obligatoria": false,
   "url_descarga": "https://github.com/alonso21vu/Control-Validacion/releases/latest/download/Validacion_PostIt.exe",
-  "notas_actualizacion": "Actualizacion de la app, (mejoras)"
+  "notas_actualizacion": "Actualizacion al momento de imprimir"
 }
