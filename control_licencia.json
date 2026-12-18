@@ -7,6 +7,6 @@
   "equipos_autorizados": [],
   "version_actual": "1.0.5",
   "actualizacion_obligatoria": false,
-  "url_descarga": "https://github.com/alonso21vu/Control-Validacion/releases/latest/download/Validacion_PostIt.exe"",
+  "url_descarga": "https://github.com/alonso21vu/Control-Validacion/releases/latest/download/Validacion_PostIt.exe",
   "notas_actualizacion": "Los campos manuales del sello (Responsable, Zona Surtido) editados en el primer PDF se aplican automáticamente a los demás CLUES respetando ediciones individuales; nuevo resumen interactivo de piezas totales por CLUES (sin repetir SHP y compatible con PDFs combinados); y opción de impresión intercalada para agrupar copias completas por PDF."
 }
