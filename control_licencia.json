@@ -5,8 +5,8 @@
   "dias_gracia_offline": 5,
   "equipos_bloqueados": [],
   "equipos_autorizados": [],
-  "version_actual": "1.0.5",
+  "version_actual": "1.0.6",
   "actualizacion_obligatoria": false,
   "url_descarga": "https://github.com/alonso21vu/Control-Validacion/releases/latest/download/Validacion_PostIt.exe",
-  "notas_actualizacion": "Los campos manuales del sello (Responsable, Zona Surtido) editados en el primer PDF se aplican automáticamente a los demás CLUES respetando ediciones individuales; nuevo resumen interactivo de piezas totales por CLUES (sin repetir SHP y compatible con PDFs combinados); y opción de impresión intercalada para agrupar copias completas por PDF."
+  "notas_actualizacion": "Nuevo menú masivo de sellos (1ra hoja por CLUES, modo limpio sin sellos, 1ra hoja por PDF o todas las páginas) con modo persistente al agregar más PDFs, toggle rápido de sello directo en la lista de documentos, separadores por CLUES y navegación rápida al hacer clic en el resumen de piezas."
 }
